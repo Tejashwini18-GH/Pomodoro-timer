@@ -25,4 +25,4 @@ Requirements
 No installations needed!
 It runs entirely in the browser.
 
-![alt text](pomodoro-output.png)
+![alt text](pomodoro-output.PNG)
